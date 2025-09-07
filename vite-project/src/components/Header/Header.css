@@ -1,0 +1,64 @@
+header {
+    min-height: 100vh;
+    background: url(../../assets/background.png);
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+}
+
+
+
+header .wrapper {
+    position: relative;
+}
+
+header .wrapper .cta {
+    position: absolute;
+    left: 75px;
+    top: 98px;
+    display: flex;
+    flex-direction: column;
+}
+
+header .cta h1 {
+    font-family: "Inter",sans-serif;
+    font-weight: 500;
+    font-size: 48px;
+    width: 510px;
+    height: 150px;
+}
+
+header .cta p {
+    color: var(--yellow-color);
+    font-family: " Inter", sans-serif;
+    font-size: 16px;
+    line-height: 25px;
+    width:561px;
+
+
+      
+}
+
+header .cta .demo-btn {
+    background-color: var(--yellow-color);
+    border-radius: 50px;
+    font-family: "Inter", serif;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 50px;
+    padding-right: 20px;
+    padding-left: 20px;
+    width: 230px;
+    height: 50px;
+    margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+header .cta .demo-btn::after{
+      content: url(../../assets/arrow.png);        
+ margin-left: 8px;
+ margin-top: 12px;
+
+
+}

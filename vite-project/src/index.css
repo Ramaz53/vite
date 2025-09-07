@@ -1,0 +1,25 @@
+:root {
+  --yellow-color: #FDED1B;
+ --dark-color: #1A2236;
+ --light-color: #27324D;
+ --light-blue-color: #334155;
+
+
+}
+*, 
+*::after,
+*::before{
+  box-sizing: border-box;
+}
+body{
+  margin: 0;
+  padding: 0;
+  font-family: "Inter",serif;
+}
+.wrapper{
+  max-width: 1280px;
+  margin: 0 auto;
+}
+a{
+  text-decoration: none;
+}

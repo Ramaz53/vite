@@ -1,0 +1,27 @@
+.contant {
+    width: 100%;
+    height: 425px;
+    background-color: var(--dark-color);
+    padding-top: 42px;
+    padding-right: 88px;
+    padding-bottom: 42px;
+    padding-left: 88px;
+    /* gap: 10px; */
+
+}
+
+.contant h1 {
+    color: var(--yellow-color);
+}
+
+.contant p {
+    color: #ffffff;
+    /* width: 1104;
+     height: 234; */
+    /* gap: 9px; */
+    font-family: "Inter", serif;
+    font-weight: 400;
+    font-size: 16px;
+    text-align: justify;
+    
+}

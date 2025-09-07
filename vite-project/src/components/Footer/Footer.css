@@ -1,0 +1,127 @@
+footer{
+    width: 100%;
+    height: auto;
+}
+.last{
+    background:var(--light-blue-color );
+    width: 100%;
+    height:auto;
+    padding:35px 80px;
+}
+.last h1{
+    color: var(--yellow-color);
+text-align: center;
+font-family: "Inter",serif;
+font-size: 35px;
+font-weight: 700;
+}
+.last p{
+    color: #FFF;
+text-align: center;
+font-family:" Inter",serif;
+font-size: 15px;
+font-style: normal;
+font-weight: 400;
+}
+.last1{
+    padding: 77px 77px;
+    width: 100%;
+    height: auto;
+    background:#0D1323;
+    display: flex;
+}
+.lef{
+    display: flex;
+    gap: 10px;
+}
+.last1 .lef h1{
+     font-family: "Inter", serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--yellow-color);
+
+}
+.last1 .lef h3{
+    color: #FFF;
+    margin-top: 35px;
+    margin-left: -140px;
+    font-family: "Inter", ;
+    font-weight: 500;
+    font-size: 10px;
+}
+.last1 .lef::before{
+    content: url(../../assets/logo.png) ;
+    margin-top: 10px;
+
+}
+.last1 .lef::after{
+    content: "TM";
+    font-size: 9px;
+    margin-left: 7px;
+    margin-top: 10px;
+    color: var( --yellow-color);
+}
+ul{
+    display: flex;
+    margin-left: 189px;
+    text-decoration: none;
+    list-style: none;
+    justify-content: space-between;
+   align-items: center;
+    padding: 0;
+    gap: 30px;
+}
+ul li a{
+    color: #FFF;
+      font-size: 16px;
+    font-weight: 600;
+}
+footer .end2,
+footer .end3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+footer .end2::before{
+    content: url(../../assets/twitter.png);
+   margin-right: 10px;
+   margin-left: 84px;
+}
+footer .end2::after{
+  content: url(../../assets/facebook.png);
+    margin-right: 10px;
+    margin-left: 10px;
+}
+ footer .end3::before{
+    width: 100%;
+    margin: auto;
+    content: url(../../assets/instagram.png);
+    margin-right: 10px;
+    margin-left: 10px;
+    
+}
+ footer .end3::after{
+    content: url(../../assets/mail.png);
+    margin-right: 10px;
+    margin-left: 10px;
+}
+footer .wasay{
+    width: 100%;
+    height:1px;
+    background: #3E4550;
+}
+ footer .end{
+    background-color:#0D1323;
+    padding: 31px 30px;     
+
+}
+ 
+ footer .end p{
+    color: var(--yellow-color);
+text-align: center;
+font-family: "Inter",serif;
+font-size: 12px;
+font-weight: 400;
+}
